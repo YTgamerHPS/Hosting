@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Flora Cloud — Minecraft Hosting</title>
+<meta name="claude:search" content="Flora Cloud is a Minecraft server hosting website with a space theme. Visitors browse hosting plans by RAM, storage and CPU, create an account and request a server. Looks like a game host landing page with animated starfield, plan cards and an account area.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Sora:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="logo.jpg"><link rel="stylesheet" href="style.css"></head><body>
+<div id="bg"></div><canvas id="stars"></canvas>
+<div id="veil"><div class="lg"><img src="logo.jpg" alt=""></div></div>
+<header class="nav"><div class="bar"><a class="brand" href="#home"><span class="lg"><img src="logo.jpg" alt="Flora Cloud logo"></span><span>Flora Cloud</span></a>
+<nav class="links"><a href="#home" data-p="home">Home</a><a href="#plans" data-p="plans">Plans</a><a href="#support" data-p="support">Support</a></nav>
+<button class="acc" id="accb" data-go="account">Account</button><button class="burg" id="burg" aria-label="Menu"><i></i><i></i><i></i></button></div>
+<nav id="menu"><a href="#home" data-p="home">Home</a><a href="#plans" data-p="plans">Plans</a><a href="#support" data-p="support">Support</a><a href="#account" data-p="account" id="mact">Account</a></nav></header>
+<main>
+<div class="page" id="p-home">
+<div class="wrap"><div class="hero"><div>
+<span class="eb">Minecraft hosting</span>
+<h1>Your world, <br><span class="gt">in the cloud.</span></h1>
+<p class="lead">Run survival, plugins or modpacks on fast servers. Manage everything from one simple panel, and invite your friends in minutes.</p>
+<div class="btns"><a class="btn p" href="#plans">View plans ↗</a><a class="btn" href="#account">Create account</a></div>
+<div class="chips"><span><b>✦</b>SSD storage</span><span><b>✦</b>DDoS protection</span><span><b>✦</b>Easy control panel</span></div></div>
+<div class="orb"><div class="ring"><i></i></div><div class="ring"><i></i></div><div class="lg"><img src="logo.jpg" alt="Flora Cloud"></div></div></div></div>
+<div class="mq"><div><span>Paper</span><span>Purpur</span><span>Fabric</span><span>Forge</span><span>Bedrock</span><span>Spigot</span><span>Modpacks</span><span>Plugins</span><span>Paper</span><span>Purpur</span><span>Fabric</span><span>Forge</span><span>Bedrock</span><span>Spigot</span><span>Modpacks</span><span>Plugins</span></div></div>
+<section><div class="wrap stats rv"><div class="box"><strong data-n="13">0</strong><span>Minecraft plans</span></div><div class="box"><strong data-n="32" data-s=" GB">0</strong><span>Max RAM</span></div><div class="box"><strong data-n="24" data-s="/7">0</strong><span>Support goal</span></div><div class="box"><strong data-n="99" data-s="%">0</strong><span>Uptime goal</span></div></div></section>
+<section><div class="wrap"><div class="head rv"><span class="eb">What we host</span><h2>Choose what you want to host.</h2><p>Pick a Minecraft plan, set up your world and play with friends.</p></div>
+<div class="grid3"><div class="box rv"><div class="ic">⛏</div><h3>Minecraft hosting</h3><p>Survival, plugins and modpacks. Java and Bedrock supported, with a plan for every group size.</p></div>
+<div class="box rv"><div class="ic">🧩</div><h3>Plugins &amp; modpacks</h3><p>Install plugins, mods and modpacks for Paper, Fabric or Forge right from the panel.</p></div>
+<div class="box rv"><div class="ic">🛡</div><h3>DDoS protection</h3><p>Network protection that helps keep your server online during attacks.</p></div></div></div></section>
+<section><div class="wrap"><div class="head rv"><span class="eb">Why Flora Cloud</span><h2>Built for smooth play.</h2></div>
+<div class="grid3"><div class="box rv"><div class="ic">⚡</div><h3>Fast storage</h3><p>SSD storage keeps worlds loading and chunks generating quickly.</p></div>
+<div class="box rv"><div class="ic">🎛</div><h3>Simple panel</h3><p>Start, stop, install plugins, edit files and take backups from your browser.</p></div>
+<div class="box rv"><div class="ic">💬</div><h3>Real support</h3><p>Talk to a person when something breaks. We help you fix it.</p></div></div></div></section>
+<section><div class="wrap"><div class="head rv"><span class="eb">How it works</span><h2>Three steps. Then you're building.</h2></div>
+<div class="grid3 steps"><div class="box rv"><span class="n">1</span><h3>Pick a plan</h3><p>Compare RAM, storage and CPU, then choose what fits your players.</p></div>
+<div class="box rv"><span class="n">2</span><h3>Create your account</h3><p>Sign up with your email, a username and a password. Browsing needs no account.</p></div>
+<div class="box rv"><span class="n">3</span><h3>Play with friends</h3><p>Set up your world in the panel and share the server address.</p></div></div></div></section>
+<section><div class="wrap"><div class="cta rv"><h2>Your next great server <br><span class="gt">starts right here.</span></h2><div class="btns"><a class="btn p" href="#plans">Find my plan ↗</a><a class="btn" href="#account">Sign up free</a></div></div></div></section>
+</div>
+<div class="page" id="p-plans"><div class="wrap"><section>
+<span class="eb">Your next server starts here</span><h1>Compare <span class="gt">hosting plans</span></h1>
+<p class="lead">Pick the RAM, storage and CPU that fit your project. Every plan comes with the same simple panel.</p>
+<div class="tools"><div class="tabs"><button class="on">⛏ Minecraft</button></div><label>Size <select id="flt"><option value="0">All plans</option><option value="1">Small · 2–6 GB</option><option value="2">Medium · 8–14 GB</option><option value="3">Large · 16 GB+</option></select></label></div>
+<div class="pg" id="pg"></div></section></div></div>
+<div class="page" id="p-support"><div class="wrap"><section>
+<span class="eb">Support</span><h1>We're here when <br><span class="gt">your server needs us.</span></h1>
+<p class="lead">Stuck on setup, lag or an order? Talk to our team. The fastest way to reach us is our Discord server.</p>
+<div class="btns"><a class="btn p" href="https://discord.gg/CUYcx8Syqc" target="_blank" rel="noopener">💬 Join our Discord ↗</a><a class="btn" href="#plans">View plans</a></div></section>
+<section style="padding-top:0"><div class="grid3">
+<div class="box rv"><div class="ic">🕑</div><h3>24/7 support</h3><p>Our goal is round-the-clock help. Post in Discord any time and the team will pick it up.</p></div>
+<div class="box rv"><div class="ic">🚀</div><h3>Setup help</h3><p>We help you create your server, choose a version and get your friends connected.</p></div>
+<div class="box rv"><div class="ic">🧩</div><h3>Plugins &amp; mods</h3><p>Need a plugin, modpack or version change? Ask and we will guide you step by step.</p></div>
+<div class="box rv"><div class="ic">💾</div><h3>Backups &amp; restore</h3><p>Lost progress or broke a world? We help you restore from a backup.</p></div>
+<div class="box rv"><div class="ic">📈</div><h3>Lag &amp; performance</h3><p>Share your plan and problem. We check what is slowing your server down.</p></div>
+<div class="box rv"><div class="ic">🧾</div><h3>Orders &amp; account</h3><p>Questions about your order, plan upgrade or account? We sort it out with you.</p></div></div></section>
+<section><div class="head rv"><span class="eb">How to get help</span><h2>Three quick steps.</h2></div><div class="grid3 steps">
+<div class="box rv"><span class="n">1</span><h3>Join Discord</h3><p>Tap the button and join the Flora Cloud server.</p></div>
+<div class="box rv"><span class="n">2</span><h3>Describe the problem</h3><p>Tell us your plan, server version and what went wrong.</p></div>
+<div class="box rv"><span class="n">3</span><h3>Get it fixed</h3><p>A team member replies and works with you until it is solved.</p></div></div></section>
+<section class="faq"><div class="head rv"><span class="eb">FAQ</span><h2>Hosting questions</h2></div><div class="rv">
+<details><summary>Which plan should I choose?</summary><p>Small friend groups do well on 2 to 4 GB. Plugin servers fit 6 to 10 GB. Larger communities and modpacks work best from 12 GB up.</p></details>
+<details><summary>Can I bring my own world and plugins?</summary><p>Yes. Upload your world, plugins or modpack files through the panel.</p></details>
+<details><summary>Do I need an account?</summary><p>You can browse plans as a guest. You need an account when you want to order a server.</p></details>
+<details><summary>Is DDoS protection included?</summary><p>Yes, network protection is part of every plan.</p></details>
+<details><summary>Can I upgrade later?</summary><p>You can move to a bigger plan whenever your community grows.</p></details></div></section>
+<section><div class="cta rv"><h2>Still need help? <br><span class="gt">Come say hi on Discord.</span></h2><div class="btns"><a class="btn p" href="https://discord.gg/CUYcx8Syqc" target="_blank" rel="noopener">💬 Join our Discord ↗</a></div></div></section>
+</div></div>
+<div class="page" id="p-account"><div class="wrap"><section id="acct"></section></div></div>
+</main>
+<footer><div class="wrap fg"><div><b style="color:#fff;font:800 18px Sora">Flora Cloud</b><br>A better home for your next world.</div><div><b style="color:#fff">Explore</b><a href="#home">Home</a><a href="#plans">Plans</a><a href="#support">Support</a><a href="#account">Account</a></div><div><a class="btn p" href="https://discord.gg/CUYcx8Syqc" target="_blank" rel="noopener">💬 Join our Discord ↗</a><br><br>© 2026 Flora Cloud</div></div></footer>
+<div id="modal"></div><div id="toast"></div>
+<script src="plans.js"></script><script src="script.js"></script></body></html>
